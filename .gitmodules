@@ -1,0 +1,7 @@
+[submodule "frontend"]
+    path = accounting_frontend
+    url = git@github.com:alibaysarov/accounting_frontend.git
+
+[submodule "backend"]
+    path = accounting_backend
+    url = git@github.com:alibaysarov/accounting_backend.git
